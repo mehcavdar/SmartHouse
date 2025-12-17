@@ -1,0 +1,53 @@
+kış için
+
+
+Eşik Değeri (kW)	Aylık Fatura (TL)
+✅ 3.0         2522.28       2341.25     2173.48
+✅ 3.25		   2522.28       2489.86     2242.09
+✅ 3.5	       2522.28       2479.47     2311.70
+
+
+yaz için
+
+
+Eşik Değeri (kW)	Aylık Fatura (TL)
+✅ 3.0	2584.34 TL     2531.63       2367.57
+✅ 3.25	2584.34 TL	   2583.37       2339.27
+✅ 3.5	2584.34 TL     2587.45       2423.35
+
+
+ev  52 Kwh lik bir EV ile donatılımıştır.
+
+
+
+Ev, 4 kW şarj hızında şarj edilebilen ve 1 kW hızında deşarj edilebilen
+
+
+EV, 22:00 ile 06:00 saatleri arasında şebekeden,
+
+06:00 ile 08:00 saatleri arasında ise yenilenebilir enerji kaynaklarından şarj edilir.
+
+Gerekirse 18:00 ile 22:00 saatleri arasında eve enerji sağlar
+
+
+EV, 08:00'de evden ayrılır ve 18:00'de geri döner,
+
+bunun sonucunda şarj durumunda (SoC) %30'luk bir azalma olur.
+
+
+Analize 00:00'da başlandığında, EV'nin SoC'sinin %35 olduğunu varsayın.
+
+
+SoC sınırları %25 ile %75 arasına ayarlanmıştır.
+
+
+00               06          12             18          24
+
+ev  52 Kwh lik bir EV ile donatılımıştır.
+Ev, 4 kW şarj hızında şarj edilebilen ve 1 kW hızında deşarj edilebilen
+akşam 10 sabah 6 şebeke şarj
+sabah 6  sabah 8 yenilenebilir şarj
+akşam 6 dan 10 a kadar evi besle
+akşam 00:00 da her zaman  %35 SOC
+sabah 8 de evden çıkar akşam 6 da gelir %30 Soc azalır
+SOC degeri de %25  %75 arasında olacak
